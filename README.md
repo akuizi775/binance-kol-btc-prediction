@@ -1,11 +1,13 @@
-# 预测回测器 · 真实 KOL 预测准确率
+# 币安社区大V预测BTC行情采集系统
+
+**预测回测器 · 币安广场大V / KOL 的 BTC 涨跌预测采集、盯人提醒与准确率回测（WinForms / .NET 8）**
 
 > **学习交流**：QQ `1515236183` · 微信 `akuizi775` · 飞机（Telegram）`@akuizi775`
 >
 > **公开学习版说明**：仓库只内置虚构演示数据 `data/demo_predictions.json` 和行情 `data/BTCUSDT_1h.csv`；**不包含**真实用户采集数据、采集浏览器的登录态或 API Key。下文的真实数据统计是作者本地的实测记录，数据未随仓库提供。
 
-抓取 StockTwits 上**真实用户**发布的 BTC 看涨/看跌预测（带作者、时间戳和本人标注的方向），
-用真实 1h K 线逐条验证对错，按作者聚合准确率，并查看最准作者的最近一条预测。
+采集币安广场（币安社区）大V 发布的 BTC 看涨/看跌预测，也可导入 StockTwits 或自己的 CSV / JSON；
+用真实 K 线逐条验证对错，按作者聚合准确率，并支持关注名单、盯人和语音提醒。
 
 **exe 里内置了币安广场采集器**：点「🌐 采集」会启动一个受控的 Edge 实例，
 通过 CDP 直接截获页面自己发出的 feed 请求，采完立刻回测，不用外部脚本、不用装 Node。
@@ -325,6 +327,14 @@ PredictionBacktester/
 - 词法无法识别「反讽」「如果…则…」等复杂表述，导入前建议人工过一遍
 - 演示行情仅 400 根 1h，验证窗口超过剩余数据时会被截断并标记
 - 不构成投资建议
+
+---
+
+## 搜索关键词
+
+币安社区 · 币安广场 · 大V · KOL · BTC 预测 · BTC 行情采集 · 涨跌预测 · 准确率回测 · 作者追踪 · 盯人 · 语音提醒 · WinForms · C# · .NET 8
+
+English: Binance Square, Binance community, BTC prediction, KOL tracker, prediction accuracy, backtesting, data collection, C# WinForms.
 
 ---
 

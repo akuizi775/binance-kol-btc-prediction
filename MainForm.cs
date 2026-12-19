@@ -46,7 +46,7 @@ public sealed class MainForm : Form
 
     public MainForm()
     {
-        Text = "预测回测器 · 交易所 KOL 预测准确率 ｜ 学习交流 QQ1515236183 微信akuizi775 飞机@akuizi775";
+        Text = "币安社区大V预测BTC行情采集系统 ｜ 学习交流 QQ1515236183 微信akuizi775 飞机@akuizi775";
         Size = new Size(1320, 904);
         MinimumSize = new Size(1100, 744);
         BackColor = C_BG;

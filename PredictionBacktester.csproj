@@ -8,6 +8,9 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <AssemblyName>PredictionBacktester</AssemblyName>
     <RootNamespace>PredictionBacktester</RootNamespace>
+    <AssemblyTitle>币安社区大V预测BTC行情采集系统</AssemblyTitle>
+    <Product>币安社区大V预测BTC行情采集系统</Product>
+    <Description>币安广场大V / KOL 的 BTC 涨跌预测采集与准确率回测</Description>
     <ApplicationHighDpiMode>SystemAware</ApplicationHighDpiMode>
     <InvariantGlobalization>false</InvariantGlobalization>
     <SatelliteResourceLanguages>en;zh-Hans</SatelliteResourceLanguages>
