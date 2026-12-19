@@ -1,3 +1,0 @@
-# 可选依赖：装了会用 requests 的连接复用（更快），不装自动退回标准库 urllib。
-# pip install requests
-requests>=2.31.0

@@ -1,0 +1,19 @@
+{
+  "name": "binance-square-collector",
+  "version": "1.0.0",
+  "private": true,
+  "description": "采集币安广场公开帖子，输出 PredictionBacktester 可用的预测 JSON",
+  "type": "commonjs",
+  "main": "collect.js",
+  "scripts": {
+    "collect": "node collect.js",
+    "collect:headful": "node collect.js --headful",
+    "dump": "node collect.js --dump-raw --scrolls 2"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

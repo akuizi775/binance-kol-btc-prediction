@@ -1,0 +1,1842 @@
+[
+ {
+  "author": "多头信仰者",
+  "platform": "binance",
+  "published_at": "2026-11-25T03:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 57884.73,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，72 小时内下看 57,885，止损 59,985。"
+ },
+ {
+  "author": "情绪面达人",
+  "platform": "binance",
+  "published_at": "2026-11-25T10:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 61257.69,
+  "horizon_hours": 24,
+  "text": "缩量整理，48 小时内等方向，偏看 61,258。"
+ },
+ {
+  "author": "短线阿飞",
+  "platform": "gate",
+  "published_at": "2026-11-25T13:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 57628.34,
+  "horizon_hours": 24,
+  "text": "量能萎缩，倾向震荡下行，48 小时内关注 57,628。"
+ },
+ {
+  "author": "跟单小助手",
+  "platform": "gate",
+  "published_at": "2026-11-25T13:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 60437.29,
+  "horizon_hours": 24,
+  "text": "区间下沿支撑，48 小时内尝试 60,437。"
+ },
+ {
+  "author": "Gate量化小张",
+  "platform": "gate",
+  "published_at": "2026-11-25T15:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 56125.86,
+  "horizon_hours": 24,
+  "text": "跌破 59,400 后回抽确认，48 小时内看 56,126，趋势向下。"
+ },
+ {
+  "author": "波浪理论派",
+  "platform": "okx",
+  "published_at": "2026-11-25T17:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 56358.28,
+  "horizon_hours": 24,
+  "text": "量能萎缩，倾向震荡下行，72 小时内关注 56,358。"
+ },
+ {
+  "author": "Altcoin猎手",
+  "platform": "okx",
+  "published_at": "2026-11-25T21:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 61180.77,
+  "horizon_hours": 24,
+  "text": "缩量整理，48 小时内等方向，偏看 61,181。"
+ },
+ {
+  "author": "币圈段子手",
+  "platform": "binance",
+  "published_at": "2026-11-25T23:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58439.09,
+  "horizon_hours": 24,
+  "text": "跌破 61,039 后回抽确认，72 小时内看 58,439，趋势向下。"
+ },
+ {
+  "author": "稳健老张",
+  "platform": "okx",
+  "published_at": "2026-11-26T00:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 62217.18,
+  "horizon_hours": 24,
+  "text": "4H 双底成立，突破颈线，48 小时内目标 62,217，止损 59,490。"
+ },
+ {
+  "author": "定投君",
+  "platform": "binance",
+  "published_at": "2026-11-26T03:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 62303.01,
+  "horizon_hours": 24,
+  "text": "插针洗盘结束，48 小时内反攻 62,303。"
+ },
+ {
+  "author": "多头信仰者",
+  "platform": "binance",
+  "published_at": "2026-11-26T09:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58531.3,
+  "horizon_hours": 24,
+  "text": "日线跌破关键支撑，反弹无量，48 小时内继续看空，目标 58,531。"
+ },
+ {
+  "author": "短线阿飞",
+  "platform": "gate",
+  "published_at": "2026-11-26T16:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 59228.72,
+  "horizon_hours": 24,
+  "text": "量能萎缩，倾向震荡下行，48 小时内关注 59,229。"
+ },
+ {
+  "author": "Gate量化小张",
+  "platform": "gate",
+  "published_at": "2026-11-26T22:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58732.95,
+  "horizon_hours": 24,
+  "text": "区间上沿受阻，48 小时内试 58,733，突破再看。"
+ },
+ {
+  "author": "Altcoin猎手",
+  "platform": "okx",
+  "published_at": "2026-11-27T03:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 62367.88,
+  "horizon_hours": 24,
+  "text": "4H 双底成立，突破颈线，48 小时内目标 62,368，止损 60,743。"
+ },
+ {
+  "author": "跟单小助手",
+  "platform": "gate",
+  "published_at": "2026-11-27T04:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 63392.72,
+  "horizon_hours": 24,
+  "text": "缩量整理，48 小时内等方向，偏看 63,393。"
+ },
+ {
+  "author": "定投君",
+  "platform": "binance",
+  "published_at": "2026-11-27T06:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 62526.61,
+  "horizon_hours": 24,
+  "text": "空头拥挤度过高，反弹即将到来，48 小时内看 62,527。"
+ },
+ {
+  "author": "波浪理论派",
+  "platform": "okx",
+  "published_at": "2026-11-27T08:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 60500.19,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，48 小时内下看 60,500，止损 62,317。"
+ },
+ {
+  "author": "多头信仰者",
+  "platform": "binance",
+  "published_at": "2026-11-27T10:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 63000.41,
+  "horizon_hours": 24,
+  "text": "4H 双底成立，突破颈线，72 小时内目标 63,000，止损 60,876。"
+ },
+ {
+  "author": "稳健老张",
+  "platform": "okx",
+  "published_at": "2026-11-27T11:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 64014.97,
+  "horizon_hours": 24,
+  "text": "插针洗盘结束，72 小时内反攻 64,015。"
+ },
+ {
+  "author": "情绪面达人",
+  "platform": "binance",
+  "published_at": "2026-11-27T13:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 62924.51,
+  "horizon_hours": 24,
+  "text": "空头拥挤度过高，反弹即将到来，72 小时内看 62,925。"
+ },
+ {
+  "author": "币圈段子手",
+  "platform": "binance",
+  "published_at": "2026-11-27T15:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58315.26,
+  "horizon_hours": 24,
+  "text": "区间上沿受阻，72 小时内试 58,315，突破再看。"
+ },
+ {
+  "author": "山寨币狙击手",
+  "platform": "gate",
+  "published_at": "2026-11-28T00:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 61733.52,
+  "horizon_hours": 24,
+  "text": "恐慌指数触底，48 小时内修复性反弹至 61,734。"
+ },
+ {
+  "author": "Gate量化小张",
+  "platform": "gate",
+  "published_at": "2026-11-28T04:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 60887.29,
+  "horizon_hours": 24,
+  "text": "空头拥挤度过高，反弹即将到来，72 小时内看 60,887。"
+ },
+ {
+  "author": "短线阿飞",
+  "platform": "gate",
+  "published_at": "2026-11-28T12:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 57246.43,
+  "horizon_hours": 24,
+  "text": "日线跌破关键支撑，反弹无量，72 小时内继续看空，目标 57,246。"
+ },
+ {
+  "author": "Altcoin猎手",
+  "platform": "okx",
+  "published_at": "2026-11-28T13:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58098.54,
+  "horizon_hours": 24,
+  "text": "短线偏弱，72 小时内可能回踩 58,099，不破则观望。"
+ },
+ {
+  "author": "多头信仰者",
+  "platform": "binance",
+  "published_at": "2026-11-28T15:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 61478.6,
+  "horizon_hours": 24,
+  "text": "空头拥挤度过高，反弹即将到来，72 小时内看 61,479。"
+ },
+ {
+  "author": "情绪面达人",
+  "platform": "binance",
+  "published_at": "2026-11-28T22:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 57212.32,
+  "horizon_hours": 24,
+  "text": "日线跌破关键支撑，反弹无量，48 小时内继续看空，目标 57,212。"
+ },
+ {
+  "author": "波浪理论派",
+  "platform": "okx",
+  "published_at": "2026-11-28T22:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 57371.07,
+  "horizon_hours": 24,
+  "text": "区间上沿受阻，72 小时内试 57,371，突破再看。"
+ },
+ {
+  "author": "跟单小助手",
+  "platform": "gate",
+  "published_at": "2026-11-29T01:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58152.75,
+  "horizon_hours": 24,
+  "text": "区间上沿受阻，48 小时内试 58,153，突破再看。"
+ },
+ {
+  "author": "定投君",
+  "platform": "binance",
+  "published_at": "2026-11-29T05:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 60726.21,
+  "horizon_hours": 24,
+  "text": "恐慌指数触底，48 小时内修复性反弹至 60,726。"
+ },
+ {
+  "author": "币圈段子手",
+  "platform": "binance",
+  "published_at": "2026-11-29T05:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58030.59,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，72 小时内下看 58,031，止损 60,048。"
+ },
+ {
+  "author": "波段女神",
+  "platform": "okx",
+  "published_at": "2026-11-29T07:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 61252.52,
+  "horizon_hours": 24,
+  "text": "恐慌指数触底，48 小时内修复性反弹至 61,253。"
+ },
+ {
+  "author": "多头信仰者",
+  "platform": "binance",
+  "published_at": "2026-11-29T07:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 60828.98,
+  "horizon_hours": 24,
+  "text": "插针洗盘结束，48 小时内反攻 60,829。"
+ },
+ {
+  "author": "山寨币狙击手",
+  "platform": "gate",
+  "published_at": "2026-11-29T09:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 57325.63,
+  "horizon_hours": 24,
+  "text": "资金费率转负、持仓下降，空头占优，72 小时内目标 57,326。"
+ },
+ {
+  "author": "稳健老张",
+  "platform": "okx",
+  "published_at": "2026-11-29T12:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 57811.5,
+  "horizon_hours": 24,
+  "text": "日线跌破关键支撑，反弹无量，72 小时内继续看空，目标 57,812。"
+ },
+ {
+  "author": "Gate量化小张",
+  "platform": "gate",
+  "published_at": "2026-11-29T15:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 57765.34,
+  "horizon_hours": 24,
+  "text": "周线级别破位，48 小时内目标 57,765，反弹即空。"
+ },
+ {
+  "author": "短线阿飞",
+  "platform": "gate",
+  "published_at": "2026-11-29T19:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58420.36,
+  "horizon_hours": 24,
+  "text": "量能萎缩，倾向震荡下行，72 小时内关注 58,420。"
+ },
+ {
+  "author": "Altcoin猎手",
+  "platform": "okx",
+  "published_at": "2026-11-29T21:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 59291.41,
+  "horizon_hours": 24,
+  "text": "周线级别破位，48 小时内目标 59,291，反弹即空。"
+ },
+ {
+  "author": "多头信仰者",
+  "platform": "binance",
+  "published_at": "2026-11-30T01:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58986.72,
+  "horizon_hours": 24,
+  "text": "日线跌破关键支撑，反弹无量，72 小时内继续看空，目标 58,987。"
+ },
+ {
+  "author": "合约老猫",
+  "platform": "okx",
+  "published_at": "2026-11-30T04:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 59223.21,
+  "horizon_hours": 24,
+  "text": "跌破 61,106 后回抽确认，72 小时内看 59,223，趋势向下。"
+ },
+ {
+  "author": "波段女神",
+  "platform": "okx",
+  "published_at": "2026-11-30T09:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58066.72,
+  "horizon_hours": 24,
+  "text": "链上大额转入交易所，抛压增加，72 小时内看 58,067。"
+ },
+ {
+  "author": "山寨币狙击手",
+  "platform": "gate",
+  "published_at": "2026-11-30T09:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 57205.38,
+  "horizon_hours": 24,
+  "text": "链上大额转入交易所，抛压增加，48 小时内看 57,205。"
+ },
+ {
+  "author": "波段女神",
+  "platform": "okx",
+  "published_at": "2026-11-30T13:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 61857.48,
+  "horizon_hours": 24,
+  "text": "恐慌指数触底，72 小时内修复性反弹至 61,857。"
+ },
+ {
+  "author": "情绪面达人",
+  "platform": "binance",
+  "published_at": "2026-11-30T13:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 61964.0,
+  "horizon_hours": 24,
+  "text": "4H 双底成立，突破颈线，48 小时内目标 61,964，止损 58,320。"
+ },
+ {
+  "author": "链上数据老王",
+  "platform": "binance",
+  "published_at": "2026-11-30T15:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 57761.06,
+  "horizon_hours": 24,
+  "text": "周线级别破位，48 小时内目标 57,761，反弹即空。"
+ },
+ {
+  "author": "定投君",
+  "platform": "binance",
+  "published_at": "2026-11-30T16:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 59655.58,
+  "horizon_hours": 24,
+  "text": "4H 双底成立，突破颈线，72 小时内目标 59,656，止损 58,476。"
+ },
+ {
+  "author": "波浪理论派",
+  "platform": "okx",
+  "published_at": "2026-11-30T16:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 60137.02,
+  "horizon_hours": 24,
+  "text": "长期持有者持续吸筹，48 小时内回补至 60,137。"
+ },
+ {
+  "author": "做空大师",
+  "platform": "okx",
+  "published_at": "2026-11-30T17:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 60632.72,
+  "horizon_hours": 24,
+  "text": "长期持有者持续吸筹，48 小时内回补至 60,633。"
+ },
+ {
+  "author": "稳健老张",
+  "platform": "okx",
+  "published_at": "2026-11-30T19:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 60114.26,
+  "horizon_hours": 24,
+  "text": "恐慌指数触底，72 小时内修复性反弹至 60,114。"
+ },
+ {
+  "author": "合约老猫",
+  "platform": "okx",
+  "published_at": "2026-11-30T22:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 56941.33,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，72 小时内下看 56,941，止损 60,150。"
+ },
+ {
+  "author": "跟单小助手",
+  "platform": "gate",
+  "published_at": "2026-12-01T01:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 61246.79,
+  "horizon_hours": 24,
+  "text": "缩量整理，48 小时内等方向，偏看 61,247。"
+ },
+ {
+  "author": "多头信仰者",
+  "platform": "binance",
+  "published_at": "2026-12-01T02:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 60408.66,
+  "horizon_hours": 24,
+  "text": "长期持有者持续吸筹，48 小时内回补至 60,409。"
+ },
+ {
+  "author": "做空大师",
+  "platform": "okx",
+  "published_at": "2026-12-01T03:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 59489.48,
+  "horizon_hours": 24,
+  "text": "资金费率转负、持仓下降，空头占优，48 小时内目标 59,489。"
+ },
+ {
+  "author": "币圈段子手",
+  "platform": "binance",
+  "published_at": "2026-12-01T03:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58655.97,
+  "horizon_hours": 24,
+  "text": "量能萎缩，倾向震荡下行，48 小时内关注 58,656。"
+ },
+ {
+  "author": "Altcoin猎手",
+  "platform": "okx",
+  "published_at": "2026-12-01T05:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58979.34,
+  "horizon_hours": 24,
+  "text": "资金费率转负、持仓下降，空头占优，72 小时内目标 58,979。"
+ },
+ {
+  "author": "山寨币狙击手",
+  "platform": "gate",
+  "published_at": "2026-12-01T05:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 59281.46,
+  "horizon_hours": 24,
+  "text": "量能萎缩，倾向震荡下行，72 小时内关注 59,281。"
+ },
+ {
+  "author": "短线阿飞",
+  "platform": "gate",
+  "published_at": "2026-12-01T05:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 61865.09,
+  "horizon_hours": 24,
+  "text": "区间下沿支撑，48 小时内尝试 61,865。"
+ },
+ {
+  "author": "币圈老K",
+  "platform": "binance",
+  "published_at": "2026-12-01T06:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58495.63,
+  "horizon_hours": 24,
+  "text": "链上大额转入交易所，抛压增加，72 小时内看 58,496。"
+ },
+ {
+  "author": "Gate量化小张",
+  "platform": "gate",
+  "published_at": "2026-12-01T09:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 63241.82,
+  "horizon_hours": 24,
+  "text": "缩量整理，72 小时内等方向，偏看 63,242。"
+ },
+ {
+  "author": "链上数据老王",
+  "platform": "binance",
+  "published_at": "2026-12-01T09:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 59608.98,
+  "horizon_hours": 24,
+  "text": "跌破 61,613 后回抽确认，48 小时内看 59,609，趋势向下。"
+ },
+ {
+  "author": "链上数据老王",
+  "platform": "binance",
+  "published_at": "2026-12-01T11:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 60102.87,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，48 小时内下看 60,103，止损 61,959。"
+ },
+ {
+  "author": "合约老猫",
+  "platform": "okx",
+  "published_at": "2026-12-01T11:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 60123.8,
+  "horizon_hours": 24,
+  "text": "跌破 61,948 后回抽确认，48 小时内看 60,124，趋势向下。"
+ },
+ {
+  "author": "币圈老K",
+  "platform": "binance",
+  "published_at": "2026-12-01T14:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 59189.33,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，48 小时内下看 59,189，止损 61,453。"
+ },
+ {
+  "author": "做空大师",
+  "platform": "okx",
+  "published_at": "2026-12-01T14:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 59413.66,
+  "horizon_hours": 24,
+  "text": "周线级别破位，72 小时内目标 59,414，反弹即空。"
+ },
+ {
+  "author": "波段女神",
+  "platform": "okx",
+  "published_at": "2026-12-01T15:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 62901.25,
+  "horizon_hours": 24,
+  "text": "插针洗盘结束，48 小时内反攻 62,901。"
+ },
+ {
+  "author": "波段女神",
+  "platform": "okx",
+  "published_at": "2026-12-01T18:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58584.99,
+  "horizon_hours": 24,
+  "text": "周线级别破位，72 小时内目标 58,585，反弹即空。"
+ },
+ {
+  "author": "情绪面达人",
+  "platform": "binance",
+  "published_at": "2026-12-01T19:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 62001.42,
+  "horizon_hours": 24,
+  "text": "插针洗盘结束，48 小时内反攻 62,001。"
+ },
+ {
+  "author": "币圈老K",
+  "platform": "binance",
+  "published_at": "2026-12-02T00:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 61636.84,
+  "horizon_hours": 24,
+  "text": "4H 双底成立，突破颈线，72 小时内目标 61,637，止损 58,629。"
+ },
+ {
+  "author": "Altcoin猎手",
+  "platform": "okx",
+  "published_at": "2026-12-02T02:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 61335.76,
+  "horizon_hours": 24,
+  "text": "恐慌指数触底，72 小时内修复性反弹至 61,336。"
+ },
+ {
+  "author": "短线阿飞",
+  "platform": "gate",
+  "published_at": "2026-12-02T03:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 57656.41,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，72 小时内下看 57,656，止损 60,967。"
+ },
+ {
+  "author": "宏观观察员",
+  "platform": "okx",
+  "published_at": "2026-12-02T03:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58862.45,
+  "horizon_hours": 24,
+  "text": "链上大额转入交易所，抛压增加，48 小时内看 58,862。"
+ },
+ {
+  "author": "多头信仰者",
+  "platform": "binance",
+  "published_at": "2026-12-02T04:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 62242.97,
+  "horizon_hours": 24,
+  "text": "4H 双底成立，突破颈线，72 小时内目标 62,243，止损 58,550。"
+ },
+ {
+  "author": "合约老猫",
+  "platform": "okx",
+  "published_at": "2026-12-02T06:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 59179.31,
+  "horizon_hours": 24,
+  "text": "周线级别破位，72 小时内目标 59,179，反弹即空。"
+ },
+ {
+  "author": "跟单小助手",
+  "platform": "gate",
+  "published_at": "2026-12-02T06:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58943.18,
+  "horizon_hours": 24,
+  "text": "资金费率转负、持仓下降，空头占优，72 小时内目标 58,943。"
+ },
+ {
+  "author": "稳健老张",
+  "platform": "okx",
+  "published_at": "2026-12-02T07:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 62129.01,
+  "horizon_hours": 24,
+  "text": "缩量整理，72 小时内等方向，偏看 62,129。"
+ },
+ {
+  "author": "币圈老K",
+  "platform": "binance",
+  "published_at": "2026-12-02T09:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58851.79,
+  "horizon_hours": 24,
+  "text": "资金费率转负、持仓下降，空头占优，48 小时内目标 58,852。"
+ },
+ {
+  "author": "链上数据老王",
+  "platform": "binance",
+  "published_at": "2026-12-02T09:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 61643.0,
+  "horizon_hours": 24,
+  "text": "4H 双底成立，突破颈线，48 小时内目标 61,643，止损 59,224。"
+ },
+ {
+  "author": "波浪理论派",
+  "platform": "okx",
+  "published_at": "2026-12-02T10:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 60703.87,
+  "horizon_hours": 24,
+  "text": "缩量整理，48 小时内等方向，偏看 60,704。"
+ },
+ {
+  "author": "定投君",
+  "platform": "binance",
+  "published_at": "2026-12-02T11:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 60390.84,
+  "horizon_hours": 24,
+  "text": "长期持有者持续吸筹，48 小时内回补至 60,391。"
+ },
+ {
+  "author": "做空大师",
+  "platform": "okx",
+  "published_at": "2026-12-02T12:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58184.07,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，72 小时内下看 58,184，止损 61,039。"
+ },
+ {
+  "author": "做空大师",
+  "platform": "okx",
+  "published_at": "2026-12-02T12:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 59272.96,
+  "horizon_hours": 24,
+  "text": "周线级别破位，48 小时内目标 59,273，反弹即空。"
+ },
+ {
+  "author": "合约老猫",
+  "platform": "okx",
+  "published_at": "2026-12-02T13:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 61662.19,
+  "horizon_hours": 24,
+  "text": "恐慌指数触底，48 小时内修复性反弹至 61,662。"
+ },
+ {
+  "author": "Gate量化小张",
+  "platform": "gate",
+  "published_at": "2026-12-02T15:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 60581.28,
+  "horizon_hours": 24,
+  "text": "短线超跌，72 小时内或有反弹至 60,581，逢低关注。"
+ },
+ {
+  "author": "山寨币狙击手",
+  "platform": "gate",
+  "published_at": "2026-12-02T17:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 60643.96,
+  "horizon_hours": 24,
+  "text": "缩量整理，72 小时内等方向，偏看 60,644。"
+ },
+ {
+  "author": "波段女神",
+  "platform": "okx",
+  "published_at": "2026-12-02T19:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 58685.11,
+  "horizon_hours": 24,
+  "text": "周线级别破位，72 小时内目标 58,685，反弹即空。"
+ },
+ {
+  "author": "宏观观察员",
+  "platform": "okx",
+  "published_at": "2026-12-02T22:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 57974.3,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，48 小时内下看 57,974，止损 59,830。"
+ },
+ {
+  "author": "币圈段子手",
+  "platform": "binance",
+  "published_at": "2026-12-02T22:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 56826.38,
+  "horizon_hours": 24,
+  "text": "链上大额转入交易所，抛压增加，48 小时内看 56,826。"
+ },
+ {
+  "author": "币圈老K",
+  "platform": "binance",
+  "published_at": "2026-12-02T23:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 57248.33,
+  "horizon_hours": 24,
+  "text": "资金费率转负、持仓下降，空头占优，72 小时内目标 57,248。"
+ },
+ {
+  "author": "链上数据老王",
+  "platform": "binance",
+  "published_at": "2026-12-03T00:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 57934.47,
+  "horizon_hours": 24,
+  "text": "日线跌破关键支撑，反弹无量，48 小时内继续看空，目标 57,934。"
+ },
+ {
+  "author": "链上数据老王",
+  "platform": "binance",
+  "published_at": "2026-12-03T01:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 57241.54,
+  "horizon_hours": 24,
+  "text": "跌破 60,372 后回抽确认，48 小时内看 57,242，趋势向下。"
+ },
+ {
+  "author": "情绪面达人",
+  "platform": "binance",
+  "published_at": "2026-12-03T01:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 57970.76,
+  "horizon_hours": 24,
+  "text": "区间上沿受阻，48 小时内试 57,971，突破再看。"
+ },
+ {
+  "author": "多头信仰者",
+  "platform": "binance",
+  "published_at": "2026-12-03T04:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 60160.01,
+  "horizon_hours": 24,
+  "text": "4H 双底成立，突破颈线，48 小时内目标 60,160，止损 58,951。"
+ },
+ {
+  "author": "宏观观察员",
+  "platform": "okx",
+  "published_at": "2026-12-03T05:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 57563.54,
+  "horizon_hours": 24,
+  "text": "日线跌破关键支撑，反弹无量，48 小时内继续看空，目标 57,564。"
+ },
+ {
+  "author": "币圈老K",
+  "platform": "binance",
+  "published_at": "2026-12-03T07:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 58010.92,
+  "horizon_hours": 24,
+  "text": "插针洗盘结束，48 小时内反攻 58,011。"
+ },
+ {
+  "author": "币圈老K",
+  "platform": "binance",
+  "published_at": "2026-12-03T07:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 54872.63,
+  "horizon_hours": 24,
+  "text": "资金费率转负、持仓下降，空头占优，72 小时内目标 54,873。"
+ },
+ {
+  "author": "波段女神",
+  "platform": "okx",
+  "published_at": "2026-12-03T07:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 55735.88,
+  "horizon_hours": 24,
+  "text": "资金费率转负、持仓下降，空头占优，48 小时内目标 55,736。"
+ },
+ {
+  "author": "合约老猫",
+  "platform": "okx",
+  "published_at": "2026-12-03T09:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 54714.01,
+  "horizon_hours": 24,
+  "text": "跌破 56,556 后回抽确认，72 小时内看 54,714，趋势向下。"
+ },
+ {
+  "author": "山寨币狙击手",
+  "platform": "gate",
+  "published_at": "2026-12-03T12:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 53381.77,
+  "horizon_hours": 24,
+  "text": "4H 双底成立，突破颈线，48 小时内目标 53,382，止损 52,033。"
+ },
+ {
+  "author": "做空大师",
+  "platform": "okx",
+  "published_at": "2026-12-03T12:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 51661.62,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，72 小时内下看 51,662，止损 52,979。"
+ },
+ {
+  "author": "Gate量化小张",
+  "platform": "gate",
+  "published_at": "2026-12-03T13:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 49993.19,
+  "horizon_hours": 24,
+  "text": "量能萎缩，倾向震荡下行，48 小时内关注 49,993。"
+ },
+ {
+  "author": "短线阿飞",
+  "platform": "gate",
+  "published_at": "2026-12-03T16:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 53769.78,
+  "horizon_hours": 24,
+  "text": "区间上沿受阻，48 小时内试 53,770，突破再看。"
+ },
+ {
+  "author": "链上数据老王",
+  "platform": "binance",
+  "published_at": "2026-12-03T18:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 51152.61,
+  "horizon_hours": 24,
+  "text": "周线级别破位，48 小时内目标 51,153，反弹即空。"
+ },
+ {
+  "author": "币圈老K",
+  "platform": "binance",
+  "published_at": "2026-12-03T20:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 52554.75,
+  "horizon_hours": 24,
+  "text": "恐慌指数触底，48 小时内修复性反弹至 52,555。"
+ },
+ {
+  "author": "合约老猫",
+  "platform": "okx",
+  "published_at": "2026-12-03T21:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 51676.08,
+  "horizon_hours": 24,
+  "text": "日线跌破关键支撑，反弹无量，48 小时内继续看空，目标 51,676。"
+ },
+ {
+  "author": "币圈老K",
+  "platform": "binance",
+  "published_at": "2026-12-03T23:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 52722.84,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，72 小时内下看 52,723，止损 54,277。"
+ },
+ {
+  "author": "波浪理论派",
+  "platform": "okx",
+  "published_at": "2026-12-04T01:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 50779.5,
+  "horizon_hours": 24,
+  "text": "日线跌破关键支撑，反弹无量，48 小时内继续看空，目标 50,780。"
+ },
+ {
+  "author": "做空大师",
+  "platform": "okx",
+  "published_at": "2026-12-04T01:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 51175.67,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，48 小时内下看 51,176，止损 53,817。"
+ },
+ {
+  "author": "Altcoin猎手",
+  "platform": "okx",
+  "published_at": "2026-12-04T02:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 54483.56,
+  "horizon_hours": 24,
+  "text": "空头拥挤度过高，反弹即将到来，72 小时内看 54,484。"
+ },
+ {
+  "author": "稳健老张",
+  "platform": "okx",
+  "published_at": "2026-12-04T02:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 50572.25,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，72 小时内下看 50,572，止损 53,627。"
+ },
+ {
+  "author": "做空大师",
+  "platform": "okx",
+  "published_at": "2026-12-04T03:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 51272.28,
+  "horizon_hours": 24,
+  "text": "周线级别破位，72 小时内目标 51,272，反弹即空。"
+ },
+ {
+  "author": "币圈段子手",
+  "platform": "binance",
+  "published_at": "2026-12-04T03:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 53449.23,
+  "horizon_hours": 24,
+  "text": "插针洗盘结束，48 小时内反攻 53,449。"
+ },
+ {
+  "author": "跟单小助手",
+  "platform": "gate",
+  "published_at": "2026-12-04T07:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 50469.24,
+  "horizon_hours": 24,
+  "text": "链上大额转入交易所，抛压增加，48 小时内看 50,469。"
+ },
+ {
+  "author": "山寨币狙击手",
+  "platform": "gate",
+  "published_at": "2026-12-04T08:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 49649.47,
+  "horizon_hours": 24,
+  "text": "量能萎缩，倾向震荡下行，48 小时内关注 49,649。"
+ },
+ {
+  "author": "定投君",
+  "platform": "binance",
+  "published_at": "2026-12-04T08:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 48951.37,
+  "horizon_hours": 24,
+  "text": "跌破 51,545 后回抽确认，72 小时内看 48,951，趋势向下。"
+ },
+ {
+  "author": "波段女神",
+  "platform": "okx",
+  "published_at": "2026-12-04T09:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 49977.89,
+  "horizon_hours": 24,
+  "text": "资金费率转负、持仓下降，空头占优，72 小时内目标 49,978。"
+ },
+ {
+  "author": "宏观观察员",
+  "platform": "okx",
+  "published_at": "2026-12-04T10:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 49644.57,
+  "horizon_hours": 24,
+  "text": "跌破 50,959 后回抽确认，48 小时内看 49,645，趋势向下。"
+ },
+ {
+  "author": "币圈老K",
+  "platform": "binance",
+  "published_at": "2026-12-04T15:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 50468.76,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，48 小时内下看 50,469，止损 52,056。"
+ },
+ {
+  "author": "币圈老K",
+  "platform": "binance",
+  "published_at": "2026-12-04T16:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 52892.66,
+  "horizon_hours": 24,
+  "text": "长期持有者持续吸筹，72 小时内回补至 52,893。"
+ },
+ {
+  "author": "链上数据老王",
+  "platform": "binance",
+  "published_at": "2026-12-04T16:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 50000.17,
+  "horizon_hours": 24,
+  "text": "跌破 51,775 后回抽确认，48 小时内看 50,000，趋势向下。"
+ },
+ {
+  "author": "链上数据老王",
+  "platform": "binance",
+  "published_at": "2026-12-04T16:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 49536.43,
+  "horizon_hours": 24,
+  "text": "链上大额转入交易所，抛压增加，72 小时内看 49,536。"
+ },
+ {
+  "author": "情绪面达人",
+  "platform": "binance",
+  "published_at": "2026-12-04T17:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 52206.58,
+  "horizon_hours": 24,
+  "text": "长期持有者持续吸筹，48 小时内回补至 52,207。"
+ },
+ {
+  "author": "做空大师",
+  "platform": "okx",
+  "published_at": "2026-12-04T18:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 51812.28,
+  "horizon_hours": 24,
+  "text": "长期持有者持续吸筹，48 小时内回补至 51,812。"
+ },
+ {
+  "author": "宏观观察员",
+  "platform": "okx",
+  "published_at": "2026-12-04T19:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 48411.62,
+  "horizon_hours": 24,
+  "text": "跌破 49,332 后回抽确认，48 小时内看 48,412，趋势向下。"
+ },
+ {
+  "author": "分析师Mike",
+  "platform": "gate",
+  "published_at": "2026-12-04T20:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 50207.27,
+  "horizon_hours": 24,
+  "text": "长期持有者持续吸筹，48 小时内回补至 50,207。"
+ },
+ {
+  "author": "合约老猫",
+  "platform": "okx",
+  "published_at": "2026-12-04T20:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 47284.82,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，48 小时内下看 47,285，止损 49,608。"
+ },
+ {
+  "author": "抄底冠军",
+  "platform": "binance",
+  "published_at": "2026-12-04T20:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 47017.3,
+  "horizon_hours": 24,
+  "text": "跌破 49,755 后回抽确认，48 小时内看 47,017，趋势向下。"
+ },
+ {
+  "author": "抄底冠军",
+  "platform": "binance",
+  "published_at": "2026-12-04T21:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 50082.14,
+  "horizon_hours": 24,
+  "text": "插针洗盘结束，72 小时内反攻 50,082。"
+ },
+ {
+  "author": "波段女神",
+  "platform": "okx",
+  "published_at": "2026-12-04T22:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 46598.88,
+  "horizon_hours": 24,
+  "text": "周线级别破位，48 小时内目标 46,599，反弹即空。"
+ },
+ {
+  "author": "短线阿飞",
+  "platform": "gate",
+  "published_at": "2026-12-05T03:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 45646.79,
+  "horizon_hours": 24,
+  "text": "区间下沿支撑，48 小时内尝试 45,647。"
+ },
+ {
+  "author": "量价齐升",
+  "platform": "gate",
+  "published_at": "2026-12-05T03:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 43031.22,
+  "horizon_hours": 24,
+  "text": "资金费率转负、持仓下降，空头占优，48 小时内目标 43,031。"
+ },
+ {
+  "author": "合约老猫",
+  "platform": "okx",
+  "published_at": "2026-12-05T05:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 43624.73,
+  "horizon_hours": 24,
+  "text": "周线级别破位，48 小时内目标 43,625，反弹即空。"
+ },
+ {
+  "author": "抄底冠军",
+  "platform": "binance",
+  "published_at": "2026-12-05T06:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 43708.96,
+  "horizon_hours": 24,
+  "text": "周线级别破位，72 小时内目标 43,709，反弹即空。"
+ },
+ {
+  "author": "链上数据老王",
+  "platform": "binance",
+  "published_at": "2026-12-05T07:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 44356.79,
+  "horizon_hours": 24,
+  "text": "周线级别破位，48 小时内目标 44,357，反弹即空。"
+ },
+ {
+  "author": "Altcoin猎手",
+  "platform": "okx",
+  "published_at": "2026-12-05T08:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 46199.11,
+  "horizon_hours": 24,
+  "text": "长期持有者持续吸筹，48 小时内回补至 46,199。"
+ },
+ {
+  "author": "Gate量化小张",
+  "platform": "gate",
+  "published_at": "2026-12-05T09:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 43643.09,
+  "horizon_hours": 24,
+  "text": "跌破 46,050 后回抽确认，72 小时内看 43,643，趋势向下。"
+ },
+ {
+  "author": "币圈老K",
+  "platform": "binance",
+  "published_at": "2026-12-05T13:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 42347.46,
+  "horizon_hours": 24,
+  "text": "4H 双底成立，突破颈线，48 小时内目标 42,347，止损 40,767。"
+ },
+ {
+  "author": "宏观观察员",
+  "platform": "okx",
+  "published_at": "2026-12-05T13:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 40229.63,
+  "horizon_hours": 24,
+  "text": "资金费率转负、持仓下降，空头占优，72 小时内目标 40,230。"
+ },
+ {
+  "author": "分析师Mike",
+  "platform": "gate",
+  "published_at": "2026-12-05T15:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 44014.4,
+  "horizon_hours": 24,
+  "text": "插针洗盘结束，72 小时内反攻 44,014。"
+ },
+ {
+  "author": "波段女神",
+  "platform": "okx",
+  "published_at": "2026-12-05T18:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 45994.39,
+  "horizon_hours": 24,
+  "text": "底部放量，日线出现止跌信号，72 小时内反弹看 45,994。"
+ },
+ {
+  "author": "分析师Mike",
+  "platform": "gate",
+  "published_at": "2026-12-05T19:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 44463.55,
+  "horizon_hours": 24,
+  "text": "4H 双底成立，突破颈线，48 小时内目标 44,464，止损 43,096。"
+ },
+ {
+  "author": "山寨币狙击手",
+  "platform": "gate",
+  "published_at": "2026-12-05T21:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 41810.34,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，48 小时内下看 41,810，止损 44,010。"
+ },
+ {
+  "author": "量价齐升",
+  "platform": "gate",
+  "published_at": "2026-12-05T21:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 44170.25,
+  "horizon_hours": 24,
+  "text": "4H 双底成立，突破颈线，48 小时内目标 44,170，止损 42,712。"
+ },
+ {
+  "author": "币圈段子手",
+  "platform": "binance",
+  "published_at": "2026-12-05T21:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 43930.63,
+  "horizon_hours": 24,
+  "text": "缩量整理，72 小时内等方向，偏看 43,931。"
+ },
+ {
+  "author": "稳健老张",
+  "platform": "okx",
+  "published_at": "2026-12-05T22:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 42746.53,
+  "horizon_hours": 24,
+  "text": "短线偏弱，48 小时内可能回踩 42,747，不破则观望。"
+ },
+ {
+  "author": "波浪理论派",
+  "platform": "okx",
+  "published_at": "2026-12-05T23:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 42264.32,
+  "horizon_hours": 24,
+  "text": "日线跌破关键支撑，反弹无量，72 小时内继续看空，目标 42,264。"
+ },
+ {
+  "author": "跟单小助手",
+  "platform": "gate",
+  "published_at": "2026-12-06T00:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 43696.56,
+  "horizon_hours": 24,
+  "text": "4H 双底成立，突破颈线，48 小时内目标 43,697，止损 42,738。"
+ },
+ {
+  "author": "量价齐升",
+  "platform": "gate",
+  "published_at": "2026-12-06T02:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 45183.39,
+  "horizon_hours": 24,
+  "text": "空头拥挤度过高，反弹即将到来，72 小时内看 45,183。"
+ },
+ {
+  "author": "抄底冠军",
+  "platform": "binance",
+  "published_at": "2026-12-06T03:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 44825.57,
+  "horizon_hours": 24,
+  "text": "空头拥挤度过高，反弹即将到来，48 小时内看 44,826。"
+ },
+ {
+  "author": "定投君",
+  "platform": "binance",
+  "published_at": "2026-12-06T04:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 43605.46,
+  "horizon_hours": 24,
+  "text": "周线级别破位，48 小时内目标 43,605，反弹即空。"
+ },
+ {
+  "author": "合约老猫",
+  "platform": "okx",
+  "published_at": "2026-12-06T05:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 42392.96,
+  "horizon_hours": 24,
+  "text": "资金费率转负、持仓下降，空头占优，72 小时内目标 42,393。"
+ },
+ {
+  "author": "宏观观察员",
+  "platform": "okx",
+  "published_at": "2026-12-06T06:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 45320.25,
+  "horizon_hours": 24,
+  "text": "长期持有者持续吸筹，48 小时内回补至 45,320。"
+ },
+ {
+  "author": "短线阿飞",
+  "platform": "gate",
+  "published_at": "2026-12-06T08:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 45255.74,
+  "horizon_hours": 24,
+  "text": "恐慌指数触底，72 小时内修复性反弹至 45,256。"
+ },
+ {
+  "author": "情绪面达人",
+  "platform": "binance",
+  "published_at": "2026-12-06T08:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 43304.04,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，72 小时内下看 43,304，止损 44,402。"
+ },
+ {
+  "author": "抄底冠军",
+  "platform": "binance",
+  "published_at": "2026-12-06T09:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 45410.76,
+  "horizon_hours": 24,
+  "text": "空头拥挤度过高，反弹即将到来，72 小时内看 45,411。"
+ },
+ {
+  "author": "量价齐升",
+  "platform": "gate",
+  "published_at": "2026-12-06T10:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 46073.66,
+  "horizon_hours": 24,
+  "text": "底部放量，日线出现止跌信号，48 小时内反弹看 46,074。"
+ },
+ {
+  "author": "波段女神",
+  "platform": "okx",
+  "published_at": "2026-12-06T11:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 43803.01,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，72 小时内下看 43,803，止损 45,591。"
+ },
+ {
+  "author": "分析师Mike",
+  "platform": "gate",
+  "published_at": "2026-12-06T13:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 48118.0,
+  "horizon_hours": 24,
+  "text": "底部放量，日线出现止跌信号，72 小时内反弹看 48,118。"
+ },
+ {
+  "author": "山寨币狙击手",
+  "platform": "gate",
+  "published_at": "2026-12-06T14:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 45099.41,
+  "horizon_hours": 24,
+  "text": "短线偏弱，48 小时内可能回踩 45,099，不破则观望。"
+ },
+ {
+  "author": "Gate量化小张",
+  "platform": "gate",
+  "published_at": "2026-12-06T15:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 45267.6,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，48 小时内下看 45,268，止损 46,389。"
+ },
+ {
+  "author": "Altcoin猎手",
+  "platform": "okx",
+  "published_at": "2026-12-06T16:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 44957.58,
+  "horizon_hours": 24,
+  "text": "区间上沿受阻，48 小时内试 44,958，突破再看。"
+ },
+ {
+  "author": "分析师Mike",
+  "platform": "gate",
+  "published_at": "2026-12-06T19:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 47468.85,
+  "horizon_hours": 24,
+  "text": "底部放量，日线出现止跌信号，48 小时内反弹看 47,469。"
+ },
+ {
+  "author": "宏观观察员",
+  "platform": "okx",
+  "published_at": "2026-12-06T23:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 44206.58,
+  "horizon_hours": 24,
+  "text": "资金费率转负、持仓下降，空头占优，48 小时内目标 44,207。"
+ },
+ {
+  "author": "抄底冠军",
+  "platform": "binance",
+  "published_at": "2026-12-07T03:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 48681.6,
+  "horizon_hours": 24,
+  "text": "底部放量，日线出现止跌信号，48 小时内反弹看 48,682。"
+ },
+ {
+  "author": "量价齐升",
+  "platform": "gate",
+  "published_at": "2026-12-07T05:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 49034.31,
+  "horizon_hours": 24,
+  "text": "插针洗盘结束，48 小时内反攻 49,034。"
+ },
+ {
+  "author": "抄底冠军",
+  "platform": "binance",
+  "published_at": "2026-12-07T06:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 47041.51,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，48 小时内下看 47,042，止损 48,270。"
+ },
+ {
+  "author": "分析师Mike",
+  "platform": "gate",
+  "published_at": "2026-12-07T09:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 47445.5,
+  "horizon_hours": 24,
+  "text": "资金费率转负、持仓下降，空头占优，72 小时内目标 47,446。"
+ },
+ {
+  "author": "分析师Mike",
+  "platform": "gate",
+  "published_at": "2026-12-07T10:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 49617.54,
+  "horizon_hours": 24,
+  "text": "恐慌指数触底，72 小时内修复性反弹至 49,618。"
+ },
+ {
+  "author": "跟单小助手",
+  "platform": "gate",
+  "published_at": "2026-12-07T10:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 48858.15,
+  "horizon_hours": 24,
+  "text": "空头拥挤度过高，反弹即将到来，72 小时内看 48,858。"
+ },
+ {
+  "author": "币圈段子手",
+  "platform": "binance",
+  "published_at": "2026-12-07T12:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 48642.48,
+  "horizon_hours": 24,
+  "text": "缩量整理，48 小时内等方向，偏看 48,642。"
+ },
+ {
+  "author": "情绪面达人",
+  "platform": "binance",
+  "published_at": "2026-12-07T13:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 48614.2,
+  "horizon_hours": 24,
+  "text": "缩量整理，48 小时内等方向，偏看 48,614。"
+ },
+ {
+  "author": "量价齐升",
+  "platform": "gate",
+  "published_at": "2026-12-07T13:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 47790.12,
+  "horizon_hours": 24,
+  "text": "长期持有者持续吸筹，48 小时内回补至 47,790。"
+ },
+ {
+  "author": "稳健老张",
+  "platform": "okx",
+  "published_at": "2026-12-07T13:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 46196.16,
+  "horizon_hours": 24,
+  "text": "日线跌破关键支撑，反弹无量，72 小时内继续看空，目标 46,196。"
+ },
+ {
+  "author": "波浪理论派",
+  "platform": "okx",
+  "published_at": "2026-12-07T14:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 48180.86,
+  "horizon_hours": 24,
+  "text": "4H 双底成立，突破颈线，72 小时内目标 48,181，止损 45,760。"
+ },
+ {
+  "author": "定投君",
+  "platform": "binance",
+  "published_at": "2026-12-07T15:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 47814.54,
+  "horizon_hours": 24,
+  "text": "空头拥挤度过高，反弹即将到来，48 小时内看 47,815。"
+ },
+ {
+  "author": "宏观观察员",
+  "platform": "okx",
+  "published_at": "2026-12-07T15:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 45205.12,
+  "horizon_hours": 24,
+  "text": "资金费率转负、持仓下降，空头占优，48 小时内目标 45,205。"
+ },
+ {
+  "author": "Gate量化小张",
+  "platform": "gate",
+  "published_at": "2026-12-07T19:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 48926.77,
+  "horizon_hours": 24,
+  "text": "短线超跌，48 小时内或有反弹至 48,927，逢低关注。"
+ },
+ {
+  "author": "分析师Mike",
+  "platform": "gate",
+  "published_at": "2026-12-07T19:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 46623.19,
+  "horizon_hours": 24,
+  "text": "4H 结构转空，前低被扫，48 小时内下看 46,623，止损 47,936。"
+ },
+ {
+  "author": "抄底冠军",
+  "platform": "binance",
+  "published_at": "2026-12-07T22:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 48966.74,
+  "horizon_hours": 24,
+  "text": "4H 双底成立，突破颈线，72 小时内目标 48,967，止损 46,985。"
+ },
+ {
+  "author": "Altcoin猎手",
+  "platform": "okx",
+  "published_at": "2026-12-07T23:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 46286.23,
+  "horizon_hours": 24,
+  "text": "周线级别破位，48 小时内目标 46,286，反弹即空。"
+ },
+ {
+  "author": "短线阿飞",
+  "platform": "gate",
+  "published_at": "2026-12-07T23:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 49552.63,
+  "horizon_hours": 24,
+  "text": "区间下沿支撑，72 小时内尝试 49,553。"
+ },
+ {
+  "author": "量价齐升",
+  "platform": "gate",
+  "published_at": "2026-12-08T02:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 48753.25,
+  "horizon_hours": 24,
+  "text": "底部放量，日线出现止跌信号，48 小时内反弹看 48,753。"
+ },
+ {
+  "author": "量价齐升",
+  "platform": "gate",
+  "published_at": "2026-12-08T03:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 48414.67,
+  "horizon_hours": 24,
+  "text": "插针洗盘结束，48 小时内反攻 48,415。"
+ },
+ {
+  "author": "抄底冠军",
+  "platform": "binance",
+  "published_at": "2026-12-08T04:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": -1,
+  "target_price": 46359.23,
+  "horizon_hours": 24,
+  "text": "跌破 47,447 后回抽确认，72 小时内看 46,359，趋势向下。"
+ },
+ {
+  "author": "分析师Mike",
+  "platform": "gate",
+  "published_at": "2026-12-08T12:00:00Z",
+  "symbol": "BTCUSDT",
+  "direction": 1,
+  "target_price": 49158.06,
+  "horizon_hours": 24,
+  "text": "4H 双底成立，突破颈线，48 小时内目标 49,158，止损 47,169。"
+ }
+]

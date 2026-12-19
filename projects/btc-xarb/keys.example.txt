@@ -1,8 +1,0 @@
-# 用法：把本文件复制为 keys.txt，去掉注释行后写入 5 行有效内容（顺序固定）：
-# 第 1 行：OKX Key
-# 第 2 行：OKX Secret
-# 第 3 行：OKX Passphrase
-# 第 4 行：Gate Key
-# 第 5 行：Gate Secret
-#
-# 以 # 开头的行会被忽略，空行也会被忽略。

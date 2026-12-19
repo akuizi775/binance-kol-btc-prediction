@@ -1,31 +1,28 @@
 # 构建产物
-**/bin/
-**/obj/
-**/dist/
+bin/
+obj/
+dist/
 **/__pycache__/
-**/*.pyc
-**/node_modules/
-**/.venv/
-**/venv/
-**/out/
-**/out_cs_compare/
-**/*.exe
-**/*.dll
-**/*.pdb
-**/*.zip
-**/*.log
+*.pyc
+*.log
+*.bak
 
-# 密钥与本地配置（绝对不要提交）
-key.txt
-keys.txt
-venues.json
-settings.json
-.env
-*.pem
-*.key
-**/browser-profile/
+# 采集浏览器登录态（绝对不要提交）
+browser-profile/
 
-# 运行时数据
-**/data/state.json
-*.corrupt-*
-*.tmp
+# 真实采集数据（自行采集后也不要提交）
+data/stocktwits_predictions.json
+data/binance_square_real.json
+data/binance_square_collected.json
+data/binance_watch.json
+data/binance_positions.json
+data/binance_positions_as_preds.json
+data/binance_top_authors_all.json
+data/authors_with_profiles.json
+data/top_accuracy_authors.json
+data/watchlist.json
+data/live_feed_*.json
+data/_square_raw.json
+data/_post_ids_all.txt
+data/_old_binance_square_real.json
+data/candles/
