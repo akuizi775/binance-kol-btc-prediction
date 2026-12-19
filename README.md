@@ -16,7 +16,7 @@
 
 ## 下载与构建
 
-- **Windows x64 自包含版**：见 [Releases](https://github.com/akuizi775/crypto-trading-toolkit/releases/latest)，解压后双击 `PredictionBacktester.exe`，无需安装 .NET。
+- **Windows x64 自包含版**：见 [Releases](https://github.com/akuizi775/binance-kol-btc-prediction/releases/latest)，解压后双击 `PredictionBacktester.exe`，无需安装 .NET。
 - **从源码构建**：安装 .NET 8 SDK 后，在项目目录执行 `dotnet publish PredictionBacktester.csproj -c Release -r win-x64 --self-contained true -o dist\PredictionBacktester-app`。
 
 ## 0. 在 exe 里完成整个闭环
