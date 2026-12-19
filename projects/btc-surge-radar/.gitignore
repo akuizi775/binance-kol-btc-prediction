@@ -1,0 +1,8 @@
+node_modules/
+data/state.json
+data/state.json.corrupt-*
+data/state.json.tmp-*
+data/test-*.json
+data/test-*.json.corrupt-*
+docs/tmp/
+*.log

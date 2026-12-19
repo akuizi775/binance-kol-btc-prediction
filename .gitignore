@@ -1,0 +1,31 @@
+# 构建产物
+**/bin/
+**/obj/
+**/dist/
+**/__pycache__/
+**/*.pyc
+**/node_modules/
+**/.venv/
+**/venv/
+**/out/
+**/out_cs_compare/
+**/*.exe
+**/*.dll
+**/*.pdb
+**/*.zip
+**/*.log
+
+# 密钥与本地配置（绝对不要提交）
+key.txt
+keys.txt
+venues.json
+settings.json
+.env
+*.pem
+*.key
+**/browser-profile/
+
+# 运行时数据
+**/data/state.json
+*.corrupt-*
+*.tmp

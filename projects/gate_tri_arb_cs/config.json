@@ -1,0 +1,1 @@
+{"ApiKey":"","ApiSecret":"","Hub":"USDT","Budget":100,"MinNetBps":65,"SlippageBps":4,"ScanMs":800,"MaxCandidates":6,"DefaultTakerBps":20,"DryRun":true,"Levels":20,"BookTimeoutMs":8000,"RateLimitPerSec":8,"RateLimitBackoffMs":3000}

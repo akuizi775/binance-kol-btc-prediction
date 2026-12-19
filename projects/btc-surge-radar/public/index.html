@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="币安 BTCUSDT 急涨急跌盯盘：短时异动语音警报、上涨追多下跌追空的模拟合约自动交易与盈亏统计。">
+  <title>急涨急跌雷达 · BTCUSDT 模拟合约</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.2 1.6 4.6 13.1h5.6L8.9 22.4 19.4 9.7h-5.8l-.4-8.1Z"/></svg>
+        </div>
+        <div class="brand-text">
+          <div class="brand-name">急涨急跌雷达</div>
+          <div class="brand-sub">BTCUSDT · 合约模拟盯盘</div>
+        </div>
+      </div>
+
+      <div class="top-ticker" aria-label="BTCUSDT 最新行情">
+        <span class="top-ticker-label">BTC / USDT</span>
+        <span class="top-ticker-price mono" id="topPrice">--</span>
+        <span class="top-ticker-change" id="topChange24">--</span>
+      </div>
+
+      <div class="top-actions">
+        <div class="feed-pill" id="feedPill" data-state="idle" title="行情通道状态">
+          <span class="feed-dot" aria-hidden="true"></span>
+          <span id="feedText">探测行情通道</span>
+        </div>
+        <button class="voice-btn" id="voiceBtn" type="button" aria-pressed="true" title="开启或关闭语音播报与警报音">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M11 5 6.5 8.5H3.5v7h3L11 19V5Z"/>
+            <path class="voice-wave" d="M15 9a4.2 4.2 0 0 1 0 6M17.8 6.2a8 8 0 0 1 0 11.6"/>
+          </svg>
+          <span id="voiceBtnText">开启语音</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="disconnect-banner" id="disconnectBanner" hidden>
+    与本地服务的连接中断，正在自动重连。行情与账户状态会在连接恢复后同步…
+  </div>
+
+  <main class="shell">
+    <div class="audio-hint" id="audioHint">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M11 5 6.5 8.5H3.5v7h3L11 19V5Z"/>
+        <path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/>
+      </svg>
+      <span>点击页面任意位置，<b>开启语音播报与警报音</b></span>
+      <span class="audio-hint-tag">浏览器要求先交互一次</span>
+    </div>
+
+    <section class="pnl-board" id="pnlBoard" aria-label="盈亏看板">
+      <div class="pnl-main">
+        <div class="pnl-label">
+          <span>总盈亏 (USDT)</span>
+          <span class="pnl-live"><i aria-hidden="true"></i>实时</span>
+        </div>
+        <div class="pnl-value mono" id="heroTotalPnl">--</div>
+        <div class="pnl-subline">
+          <span class="pnl-chip" id="heroTotalPnlPct">--</span>
+          <span class="pnl-equity" id="heroEquity">总权益 -- USDT</span>
+        </div>
+        <div class="pnl-breakdown">
+          <span>已实现 <b id="heroRealized">--</b></span>
+          <span>未实现 <b id="heroUnrealized">--</b></span>
+          <span>手续费 <b id="heroFees">--</b></span>
+        </div>
+      </div>
+      <div class="pnl-side">
+        <div class="autotrade-status" id="heroAutoStatus">
+          <span class="auto-dot" aria-hidden="true"></span>
+          <div class="auto-copy">
+            <b id="heroAutoTitle">全自动追高追空运行中</b>
+            <small id="heroAutoDesc">涨了追高做多 · 跌了追空做空 · 无需手动操作</small>
+          </div>
+        </div>
+        <div class="hero-position" id="heroPosition">正在连接行情与账户…</div>
+        <div class="pnl-mini-grid">
+          <div><span>胜率</span><b id="heroWinRate">--</b></div>
+          <div><span>交易次数</span><b id="heroTradeCount">0</b></div>
+          <div><span>最大回撤</span><b id="heroDrawdown">0.00</b></div>
+          <div><span>盈亏比</span><b id="heroProfitFactor">--</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics" aria-label="市场概览">
+      <article class="metric-card price-card">
+        <div class="metric-head">
+          <span class="metric-label">BTCUSDT 最新价</span>
+          <span class="metric-tag" id="priceSourceTag">币安行情</span>
+        </div>
+        <div class="metric-value mono" id="metricPrice">--</div>
+        <div class="metric-foot" id="metricRange">24h 高 -- · 低 --</div>
+      </article>
+
+      <article class="metric-card signal-card">
+        <div class="metric-head">
+          <span class="metric-label" id="metricWindowLabel">15秒涨跌</span>
+          <span class="state-pill" id="marketStatePill" data-state="warmup">等待行情</span>
+        </div>
+        <div class="metric-value mono signal-value" id="metricChange">--</div>
+        <div class="progress-track" aria-hidden="true"><span class="progress-fill" id="signalProgress"></span></div>
+        <div class="metric-foot" id="metricThresholdText">触发阈值 ±0.25%</div>
+      </article>
+
+      <article class="metric-card">
+        <div class="metric-head">
+          <span class="metric-label">1分钟涨跌</span>
+          <span class="metric-tag">短线动能</span>
+        </div>
+        <div class="metric-value mono" id="metricChange60">--</div>
+        <div class="metric-foot" id="metricChange60Sub">最近 60 秒</div>
+      </article>
+
+      <article class="metric-card">
+        <div class="metric-head">
+          <span class="metric-label">24小时涨跌</span>
+          <span class="metric-tag" id="metricVolumeTag">24h成交 --</span>
+        </div>
+        <div class="metric-value mono" id="metricChange24">--</div>
+        <div class="metric-foot" id="metric24Range">高 -- · 低 --</div>
+      </article>
+    </section>
+
+    <div class="workspace">
+      <div class="main-col">
+        <section class="panel chart-panel" aria-label="价格走势">
+          <div class="panel-head">
+            <div class="panel-title">
+              <h2>价格走势</h2>
+              <span class="panel-sub" id="chartSub">最近 60 秒 · 逐笔成交</span>
+            </div>
+            <div class="segmented" id="rangeTabs" role="group" aria-label="图表时间范围">
+              <button type="button" data-range="60" class="active">60秒</button>
+              <button type="button" data-range="180">3分钟</button>
+              <button type="button" data-range="300">5分钟</button>
+            </div>
+          </div>
+          <div class="chart-wrap" id="chartWrap">
+            <canvas id="priceChart" aria-label="BTCUSDT 价格折线图"></canvas>
+            <div class="chart-empty" id="chartEmpty">正在采集币安行情…</div>
+            <div class="chart-tooltip" id="chartTip" hidden></div>
+          </div>
+          <div class="chart-foot">
+            <span><i class="legend-dot up"></i>上涨</span>
+            <span><i class="legend-dot down"></i>下跌</span>
+            <span><i class="legend-dash warn"></i>开仓价</span>
+            <span><i class="legend-dash tp"></i>止盈</span>
+            <span><i class="legend-dash sl"></i>止损</span>
+            <span class="chart-foot-right">触发阈值 <b id="thresholdLegend">±0.25%</b> / <b id="windowLegend">15</b> 秒</span>
+          </div>
+        </section>
+
+        <section class="panel position-panel" aria-label="当前持仓">
+          <div class="panel-head">
+            <div class="panel-title">
+              <h2>当前持仓</h2>
+              <span class="panel-sub" id="positionSub">空仓</span>
+            </div>
+          </div>
+          <div id="positionBody"></div>
+        </section>
+
+        <section class="panel account-panel" aria-label="模拟账户">
+          <div class="panel-head">
+            <div class="panel-title">
+              <h2>模拟账户</h2>
+              <span class="panel-sub">逐仓 · 手续费与滑点已计入</span>
+            </div>
+            <button class="link-btn danger" id="resetBtn" type="button">重置账户</button>
+          </div>
+          <div class="account-hero">
+            <div class="equity-block">
+              <span class="eyebrow">总权益 (USDT)</span>
+              <div class="equity-value mono" id="accountEquity">--</div>
+              <span class="total-pnl" id="accountTotalPnl">总盈亏 --</span>
+            </div>
+            <div class="equity-chart-wrap">
+              <canvas id="equityChart" aria-label="模拟账户权益曲线"></canvas>
+            </div>
+          </div>
+          <div class="stat-grid">
+            <div class="stat">
+              <span class="stat-label">可用余额</span>
+              <span class="stat-value mono" id="statBalance">--</span>
+              <span class="stat-sub" id="statMargin">保证金占用 --</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">已实现盈亏</span>
+              <span class="stat-value mono" id="statRealized">--</span>
+              <span class="stat-sub">含手续费</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">手续费</span>
+              <span class="stat-value mono" id="statFees">--</span>
+              <span class="stat-sub" id="statFeesSub">单边 --</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">交易次数</span>
+              <span class="stat-value mono" id="statTrades">0</span>
+              <span class="stat-sub" id="statTradesSub">胜 -- · 负 --</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">胜率</span>
+              <span class="stat-value mono" id="statWinRate">--</span>
+              <span class="stat-sub">盈利单占比</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">盈亏比</span>
+              <span class="stat-value mono" id="statProfitFactor">--</span>
+              <span class="stat-sub">总盈利 / 总亏损</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">最大回撤</span>
+              <span class="stat-value mono" id="statDrawdown">--</span>
+              <span class="stat-sub" id="statDrawdownSub">--</span>
+            </div>
+            <div class="stat">
+              <span class="stat-label">平均持仓</span>
+              <span class="stat-value mono" id="statAvgHold">--</span>
+              <span class="stat-sub" id="statAvgHoldSub">最佳 --</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel trades-panel" aria-label="成交记录">
+          <div class="panel-head">
+            <div class="panel-title">
+              <h2>成交记录</h2>
+              <span class="panel-sub" id="tradesSub">最近 0 笔</span>
+            </div>
+            <a class="btn tiny ghost" id="exportLink" href="/api/trades.csv" download>导出 CSV</a>
+          </div>
+          <div class="table-wrap is-empty" id="tradesWrap">
+            <table class="trades-table">
+              <thead>
+                <tr>
+                  <th class="left">平仓时间</th>
+                  <th class="left">方向</th>
+                  <th class="right">开仓 → 平仓</th>
+                  <th class="right">数量</th>
+                  <th class="right">杠杆</th>
+                  <th class="right">保证金</th>
+                  <th class="right">净盈亏</th>
+                  <th class="right">收益率</th>
+                  <th class="right">原因</th>
+                </tr>
+              </thead>
+              <tbody id="tradesBody"></tbody>
+            </table>
+            <div class="table-empty" id="tradesEmpty">暂无成交记录，出现暴涨/暴跌信号并自动开仓后会显示在这里</div>
+          </div>
+        </section>
+      </div>
+
+      <aside class="side-col">
+        <section class="panel control-panel" aria-label="全自动追高追空">
+          <div class="panel-head">
+            <div class="panel-title">
+              <h2>全自动追高追空</h2>
+              <span class="panel-sub">涨了追多 · 跌了追空</span>
+            </div>
+            <span class="engine-badge" id="engineBadge">全自动运行中</span>
+          </div>
+
+          <form id="settingsForm" novalidate autocomplete="off">
+            <div class="switch-row">
+              <div>
+                <div class="switch-title">全自动追高追空</div>
+                <div class="switch-desc">上涨信号追高做多 · 下跌信号追空做空</div>
+              </div>
+              <label class="switch" title="全自动追高追空开关">
+                <input type="checkbox" id="autoTrade" name="autoTrade">
+                <span class="slider"></span>
+                <span class="sr-only">全自动追高追空</span>
+              </label>
+            </div>
+
+            <div class="form-grid">
+              <label class="field">
+                <span class="field-label">检测窗口 <span class="unit-hint">5–120</span></span>
+                <span class="input-wrap"><input type="number" name="windowSec" id="windowSec" inputmode="decimal" step="1" min="5" max="120"><span class="input-unit">秒</span></span>
+              </label>
+              <label class="field">
+                <span class="field-label">触发幅度 <span class="unit-hint">0.05–5</span></span>
+                <span class="input-wrap"><input type="number" name="thresholdPct" id="thresholdPct" inputmode="decimal" step="0.01" min="0.05" max="5"><span class="input-unit">%</span></span>
+              </label>
+              <label class="field">
+                <span class="field-label">同向冷却 <span class="unit-hint">5–300</span></span>
+                <span class="input-wrap"><input type="number" name="cooldownSec" id="cooldownSec" inputmode="decimal" step="1" min="5" max="300"><span class="input-unit">秒</span></span>
+              </label>
+              <label class="field">
+                <span class="field-label">每单保证金 <span class="unit-hint">≥10</span></span>
+                <span class="input-wrap"><input type="number" name="marginPerTrade" id="marginPerTrade" inputmode="decimal" step="10" min="10" max="1000000"><span class="input-unit">USDT</span></span>
+              </label>
+              <label class="field">
+                <span class="field-label">杠杆 <span class="unit-hint">1–125</span></span>
+                <span class="input-wrap"><input type="number" name="leverage" id="leverage" inputmode="decimal" step="1" min="1" max="125"><span class="input-unit">x</span></span>
+              </label>
+              <label class="field">
+                <span class="field-label">止盈 <span class="unit-hint">0=关闭</span></span>
+                <span class="input-wrap"><input type="number" name="tpPct" id="tpPct" inputmode="decimal" step="0.05" min="0" max="50"><span class="input-unit">%</span></span>
+              </label>
+              <label class="field">
+                <span class="field-label">止损 <span class="unit-hint">0=关闭</span></span>
+                <span class="input-wrap"><input type="number" name="slPct" id="slPct" inputmode="decimal" step="0.05" min="0" max="50"><span class="input-unit">%</span></span>
+              </label>
+              <label class="field">
+                <span class="field-label">最长持仓 <span class="unit-hint">0=关闭</span></span>
+                <span class="input-wrap"><input type="number" name="maxHoldSec" id="maxHoldSec" inputmode="decimal" step="1" min="0" max="7200"><span class="input-unit">秒</span></span>
+              </label>
+              <label class="field">
+                <span class="field-label">手续费率 <span class="unit-hint">单边</span></span>
+                <span class="input-wrap"><input type="number" name="feeRatePct" id="feeRatePct" inputmode="decimal" step="0.005" min="0" max="0.5"><span class="input-unit">%</span></span>
+              </label>
+              <label class="field">
+                <span class="field-label">滑点 <span class="unit-hint">0–50</span></span>
+                <span class="input-wrap"><input type="number" name="slippageBps" id="slippageBps" inputmode="decimal" step="0.5" min="0" max="50"><span class="input-unit">bp</span></span>
+              </label>
+            </div>
+
+            <div class="form-actions">
+              <button class="btn primary" type="submit" id="saveSettingsBtn">保存并生效</button>
+              <button class="btn ghost" type="button" id="defaultsBtn">恢复默认</button>
+              <span class="dirty-flag" id="dirtyFlag" hidden>未保存</span>
+            </div>
+          </form>
+
+          <details class="manual-details" id="manualDetails">
+            <summary>手动干预（可选，平时无需打开）</summary>
+            <div class="manual-row">
+              <button class="btn long" type="button" id="manualLongBtn">手动做多</button>
+              <button class="btn short" type="button" id="manualShortBtn">手动做空</button>
+            </div>
+            <div class="manual-note">全自动追高追空开启时，信号出现后会自动开仓；这里仅用于你想临时自己开一笔的情况。</div>
+          </details>
+          <div class="engine-note">参数仅对之后新开的仓位生效。模拟合约按逐仓计算，强平模型使用 0.5% 维持保证金率；所有成交均计入手续费与滑点。</div>
+        </section>
+
+        <section class="panel alerts-panel" aria-label="异动信号">
+          <div class="panel-head">
+            <div class="panel-title">
+              <h2>异动信号</h2>
+              <span class="panel-sub" id="alertCount">0 条</span>
+            </div>
+            <button class="btn tiny ghost" id="testVoiceBtn" type="button" title="播放一次不影响账户的语音与警报音试听">试听语音</button>
+          </div>
+          <div class="alert-list" id="alertList"></div>
+        </section>
+      </aside>
+    </div>
+
+    <footer class="footer">
+      <span>行情来自币安 USDⓈ-M 永续公开接口 · 仅作模拟交易与观察，不构成投资建议</span>
+      <span class="footer-sep">·</span>
+      <span>信号只在持续盯盘时产生，页面关闭后不会补发</span>
+    </footer>
+  </main>
+
+  <div class="edge-flash" id="edgeFlash" aria-hidden="true"></div>
+
+  <div class="alert-burst" id="alertBurst" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="burst-icon" id="burstIcon" aria-hidden="true">▲</div>
+    <div class="burst-content">
+      <div class="burst-head">
+        <span class="burst-title" id="burstTitle">急涨警报</span>
+        <span class="burst-strength" id="burstStrength">明显异动</span>
+      </div>
+      <div class="burst-line">
+        <span class="burst-pct mono" id="burstPct">+0.00%</span>
+        <span class="burst-window" id="burstWindow">15 秒内</span>
+      </div>
+      <div class="burst-meta" id="burstMeta">BTCUSDT · 现价 --</div>
+      <div class="burst-action" id="burstAction">--</div>
+    </div>
+  </div>
+
+  <dialog class="dialog" id="resetDialog" aria-labelledby="resetDialogTitle">
+    <div class="dialog-card">
+      <h3 id="resetDialogTitle">重置模拟账户</h3>
+      <p>将按当前市价平掉持仓，并清空成交记录、盈亏统计和权益曲线；历史异动信号与引擎参数会保留。此操作不可撤销。</p>
+      <label class="dialog-field">
+        <span>初始资金 (USDT)</span>
+        <input type="number" id="resetBalance" min="100" max="100000000" step="100" value="10000" inputmode="decimal">
+      </label>
+      <div class="dialog-actions">
+        <button class="btn ghost" type="button" id="resetCancelBtn">取消</button>
+        <button class="btn danger-solid" type="button" id="resetConfirmBtn">确认重置</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>

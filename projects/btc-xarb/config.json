@@ -1,0 +1,1 @@
+{"OkxKey":"","OkxSecret":"","OkxPass":"","GateKey":"","GateSecret":"","NotionalUsdt":30,"Leverage":3,"FeeOkx":5,"FeeGate":5,"SlippageBps":2,"FundingBpsPer8h":0,"EnterNetBps":12,"TargetNetBps":8,"ExitResidualBps":1,"MinVolUsdt":5000000,"MaxGrossBps":120,"MaxSpreadBps":15,"TimeoutSec":60,"StopLossPct":2.0,"Auto":true,"Live":false,"ScanMs":2000,"CooldownSec":0,"MinOpenGapSec":2}
